@@ -1,0 +1,21 @@
+[mqtt]
+id = "nordpool-mqtt"
+host = "broker"
+port = 1883
+
+# Optional broker credentials; leave out to connect anonymously
+# username = "example"
+# password = "secret"
+topic = "test/sensors/nordpool/price"
+
+# Optional, these are the defaults
+[prices]
+# Nord Pool delivery area and currency
+area = "FI"
+currency = "EUR"
+# 60 publishes hourly average prices, 15 publishes quarter-hourly prices
+resolution_minutes = 60
+vat_percent = 25.5
+# Time of day (CET/CEST) to start polling for the next day's prices
+poll_start = "12:00:00"
+poll_interval_secs = 60
